@@ -1,0 +1,40 @@
+{"id": "q01", "pregunta": "¿Cuántos días de vacaciones se acumulan por mes trabajado?", "doc": "rrhh-vacaciones", "seccion": "2-derecho-y-devengo-de-vacaciones", "evidencia": "2,5 días por mes trabajado"}
+{"id": "q02", "pregunta": "¿Cuál es el saldo máximo de vacaciones acumulables?", "doc": "rrhh-vacaciones", "seccion": "2-derecho-y-devengo-de-vacaciones", "evidencia": "El saldo máximo acumulable es de 45 días"}
+{"id": "q03", "pregunta": "¿Cuántos días de permiso hay por matrimonio?", "doc": "rrhh-vacaciones", "seccion": "4-permisos-retribuidos", "evidencia": "Matrimonio o unión de hecho: 5 días hábiles"}
+{"id": "q04", "pregunta": "¿Con cuánta antelación se pide una ausencia de más de tres días?", "doc": "rrhh-vacaciones", "seccion": "3-solicitud-y-aprobacion", "evidencia": "al menos 15 días naturales de antelación"}
+{"id": "q05", "pregunta": "¿Qué días son presenciales obligatorios en el modelo híbrido?", "doc": "rrhh-teletrabajo", "seccion": "1-principios-del-modelo-hibrido", "evidencia": "martes, miércoles y jueves"}
+{"id": "q06", "pregunta": "¿Qué velocidad de conexión mínima se exige para teletrabajar?", "doc": "rrhh-teletrabajo", "seccion": "2-requisitos-del-puesto-remoto", "evidencia": "50 Mbps de bajada y 10 Mbps de subida"}
+{"id": "q07", "pregunta": "¿Cuánto se paga por mobiliario ergonómico?", "doc": "rrhh-teletrabajo", "seccion": "2-requisitos-del-puesto-remoto", "evidencia": "350 dólares"}
+{"id": "q08", "pregunta": "¿A qué hora se libera un puesto reservado que no se validó?", "doc": "rrhh-teletrabajo", "seccion": "5-presencialidad-y-espacios", "evidencia": "a las 10:00"}
+{"id": "q09", "pregunta": "¿Cuántas semanas tiene la licencia de la persona gestante?", "doc": "rrhh-licencias", "seccion": "2-licencia-por-nacimiento", "evidencia": "14 semanas de licencia remunerada"}
+{"id": "q10", "pregunta": "¿Cuántas semanas de licencia tiene la pareja no gestante?", "doc": "rrhh-licencias", "seccion": "2-licencia-por-nacimiento", "evidencia": "8 semanas remuneradas"}
+{"id": "q11", "pregunta": "¿Cuánto dura la pausa diaria de lactancia?", "doc": "rrhh-licencias", "seccion": "5-lactancia-y-espacios", "evidencia": "45 minutos para lactancia"}
+{"id": "q12", "pregunta": "¿Cuál es el límite para aceptar regalos de proveedores?", "doc": "rrhh-conducta", "seccion": "4-regalos-y-atenciones", "evidencia": "75 dólares"}
+{"id": "q13", "pregunta": "¿En cuánto tiempo se acusa recibo de una denuncia?", "doc": "rrhh-conducta", "seccion": "6-denuncia-e-investigacion", "evidencia": "3 días hábiles"}
+{"id": "q14", "pregunta": "¿Cuántos objetivos se acuerdan por semestre?", "doc": "rrhh-desempeno", "seccion": "2-definicion-de-objetivos", "evidencia": "entre tres y cinco objetivos"}
+{"id": "q15", "pregunta": "¿Cuánto dura un plan de mejora tras una evaluación de no cumple?", "doc": "rrhh-desempeno", "seccion": "3-escala-y-calibracion", "evidencia": "60 días con objetivos concretos"}
+{"id": "q16", "pregunta": "¿Qué ajuste salarial mínimo conlleva una promoción?", "doc": "rrhh-desempeno", "seccion": "5-promociones", "evidencia": "al menos el 10 por ciento"}
+{"id": "q17", "pregunta": "¿Cuál es la longitud mínima de contraseña para cuentas humanas?", "doc": "seg-contrasenas", "seccion": "2-requisitos-de-contrasenas", "evidencia": "14 caracteres"}
+{"id": "q18", "pregunta": "¿Cada cuánto se rota la contraseña de una cuenta de servicio?", "doc": "seg-contrasenas", "seccion": "4-cuentas-privilegiadas", "evidencia": "cada 180 días"}
+{"id": "q19", "pregunta": "¿Cuántos intentos fallidos bloquean una cuenta?", "doc": "seg-contrasenas", "seccion": "5-bloqueo-y-recuperacion", "evidencia": "Tras 8 intentos fallidos"}
+{"id": "q20", "pregunta": "¿En qué plazo máximo se notifica un incidente internamente?", "doc": "seg-incidentes", "seccion": "2-notificacion", "evidencia": "1 hora desde la detección"}
+{"id": "q21", "pregunta": "¿Cuándo se notifica a la autoridad por datos personales afectados?", "doc": "seg-incidentes", "seccion": "4-respuesta", "evidencia": "72 horas"}
+{"id": "q22", "pregunta": "¿Cuánto dura una sesión VPN?", "doc": "seg-acceso-remoto", "seccion": "2-vpn-corporativa", "evidencia": "caducan a las 12 horas"}
+{"id": "q23", "pregunta": "¿Cuánto dura el acceso remoto de un proveedor?", "doc": "seg-acceso-remoto", "seccion": "5-terceros-y-soporte", "evidencia": "máximo de 30 días"}
+{"id": "q24", "pregunta": "¿Qué nivel de clasificación tienen los datos de salud?", "doc": "seg-clasificacion", "seccion": "2-niveles-de-clasificacion", "evidencia": "datos de salud"}
+{"id": "q25", "pregunta": "¿Cuánto tiempo se conserva la facturación?", "doc": "seg-clasificacion", "seccion": "6-retencion-y-eliminacion", "evidencia": "facturación 7 años"}
+{"id": "q26", "pregunta": "¿Se puede usar IA generativa con datos confidenciales?", "doc": "seg-uso-aceptable", "seccion": "2-software", "evidencia": "nunca con información confidencial o restringida"}
+{"id": "q27", "pregunta": "¿Cuánto se conservan los registros de navegación?", "doc": "seg-uso-aceptable", "seccion": "5-monitorizacion", "evidencia": "90 días"}
+{"id": "q28", "pregunta": "¿Cuántas cotizaciones se piden entre 5.001 y 25.000 dólares?", "doc": "compras-proceso", "seccion": "2-umbrales-de-aprobacion", "evidencia": "tres cotizaciones"}
+{"id": "q29", "pregunta": "¿Cuál es el plazo de pago estándar a proveedores?", "doc": "compras-proceso", "seccion": "6-facturacion-y-pago", "evidencia": "30 días desde la recepción conforme"}
+{"id": "q30", "pregunta": "¿Cada cuánto se evalúa un proveedor de riesgo alto?", "doc": "compras-proveedores", "seccion": "3-categorias-de-riesgo", "evidencia": "Evaluación semestral"}
+{"id": "q31", "pregunta": "¿Qué porcentaje del gasto no debe superar un proveedor crítico?", "doc": "compras-proveedores", "seccion": "6-concentracion-y-dependencia", "evidencia": "40 por ciento del gasto"}
+{"id": "q32", "pregunta": "¿Cuál es el viático diario en Panamá?", "doc": "compras-viajes", "seccion": "5-viaticos", "evidencia": "45 dólares en Panamá"}
+{"id": "q33", "pregunta": "¿Cuál es el límite mensual estándar de la tarjeta corporativa?", "doc": "compras-tarjetas", "seccion": "2-limites", "evidencia": "3.000 dólares"}
+{"id": "q34", "pregunta": "¿Cuál es el tiempo de primera respuesta para un incidente P1?", "doc": "soporte-niveles", "seccion": "2-niveles-de-servicio", "evidencia": "Respuesta en 15 minutos"}
+{"id": "q35", "pregunta": "¿Cuál es el objetivo de satisfacción CSAT?", "doc": "soporte-niveles", "seccion": "6-medicion", "evidencia": "4,3 o superior"}
+{"id": "q36", "pregunta": "¿Cuándo se cierra un ticket si el cliente no responde?", "doc": "soporte-tickets", "seccion": "4-seguimiento", "evidencia": "5 días hábiles"}
+{"id": "q37", "pregunta": "¿Cuál es el RTO de los servicios críticos?", "doc": "soporte-criticos", "seccion": "3-continuidad", "evidencia": "objetivo de recuperación (RTO) de 2 horas"}
+{"id": "q38", "pregunta": "¿Cuánto crédito genera un incumplimiento de disponibilidad?", "doc": "soporte-criticos", "seccion": "6-creditos-de-servicio", "evidencia": "5 por ciento del cargo mensual"}
+{"id": "q39", "pregunta": "¿Cuántos datos se verifican para identificar a un solicitante?", "doc": "soporte-privacidad", "seccion": "2-identificacion-del-solicitante", "evidencia": "al menos dos datos"}
+{"id": "q40", "pregunta": "¿Cuál es la vigencia máxima de un artículo de procedimientos?", "doc": "soporte-conocimiento", "seccion": "3-revision-y-vigencia", "evidencia": "12 meses para procedimientos"}

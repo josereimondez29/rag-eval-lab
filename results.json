@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "preguntas": 40,
+    "chunks": 158,
+    "documentos": 19,
+    "k": 5,
+    "modo_generacion": "extractivo",
+    "umbral_soporte": 0.6,
+    "generado": "2026-12-11T15:26:11+00:00"
+  },
+  "metrics": {
+    "recall@3": 0.975,
+    "recall@5": 1.0,
+    "mrr": 0.9133,
+    "precision_citas": 0.825,
+    "groundedness": 0.9096,
+    "tasa_sin_soporte": 0.0
+  },
+  "ablation": {
+    "bm25": {
+      "recall@3": 0.975,
+      "recall@5": 1.0,
+      "mrr": 0.9133
+    },
+    "tfidf": {
+      "recall@3": 0.975,
+      "recall@5": 1.0,
+      "mrr": 0.9258
+    },
+    "hybrid": {
+      "recall@3": 0.975,
+      "recall@5": 1.0,
+      "mrr": 0.9133
+    }
+  },
+  "fallos": []
+}
